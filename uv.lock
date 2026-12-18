@@ -1,9 +1,6 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.12.*"
-
-[options]
-prerelease-mode = "allow"
 
 [[package]]
 name = "argcomplete"
@@ -224,7 +221,7 @@ cli = [
 
 [[package]]
 name = "icecream"
-version = "2.1.5"
+version = "2.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asttokens" },
@@ -232,9 +229,9 @@ dependencies = [
     { name = "executing" },
     { name = "pygments" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/5f/9635c20f14f558768e89b0e20c32ca852640b8973e102ff2f6ee229bbebc/icecream-2.1.5.tar.gz", hash = "sha256:14d21e3383326a69a8c1a3bcf11f83283459f0d269ece5af83fce2c0d663efec", size = 16744, upload-time = "2025-06-25T18:02:31.44Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0b/7d/0639b67020deae2db16206d9468e99cf3fb368c848dadcd5c85dcd3ff6c5/icecream-2.3.1.tar.gz", hash = "sha256:a727d0972775510b216da6cc314d100411690a85b73884fd13a66eaaa1ed690d", size = 23523, upload-time = "2026-12-13T13:31:38.187Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/36/0a/9496191b82b2839cc92fc713a5888931ab301dfcc55b9d5a49665cdb2aa5/icecream-2.1.5-py3-none-any.whl", hash = "sha256:c020917c5cb180a528dbba170250ccd8b74ebc75f2a7a8e839819bf959b9f80c", size = 14378, upload-time = "2025-06-25T18:02:30.262Z" },
+    { url = "https://files.pythonhosted.org/packages/51/d8/d6e754be815b782a769bc922e52e682b938199a4ebddda21a633193969da/icecream-2.3.1-py3-none-any.whl", hash = "sha256:83965dafff9723cf82a77ec599f0f8f0b0da87bdb22c3823fc10cdbcebdfe585", size = 11470, upload-time = "2026-12-13T13:31:37.084Z" },
 ]
 
 [[package]]
